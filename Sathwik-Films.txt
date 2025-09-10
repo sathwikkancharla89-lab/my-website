@@ -1,0 +1,9 @@
+sathwik-films/
+│
+├── index.html        (Homepage with navigation and sections)
+├── style.css         (All website styling: colors, layout, fonts)
+├── script.js         (Interactive features: script viewer, navigation, etc.)
+│
+└── assets/           (Folder for images, PDFs, logos, etc.)
+    ├── images/       (crew photos, banners, etc.)
+    └── scripts/      (PDF scripts uploaded here)

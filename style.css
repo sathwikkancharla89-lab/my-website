@@ -1,0 +1,143 @@
+/* -------------------------
+   General Styles
+--------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+/* -------------------------
+   Header / Navigation
+--------------------------*/
+header {
+    background-color: #ff9900; /* Orange */
+    padding: 15px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ff0000; /* Red on hover */
+}
+
+/* -------------------------
+   Hero Section
+--------------------------*/
+.hero {
+    background-color: #fff3e0; /* Light yellow */
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: #ff6600; /* Dark orange */
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #ff3300; /* Red-orange */
+}
+
+/* -------------------------
+   Sections
+--------------------------*/
+section {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+section h2 {
+    font-size: 2rem;
+    color: #ff6600;
+    margin-bottom: 20px;
+}
+
+section h3 {
+    color: #ff3300;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* -------------------------
+   Contact Section
+--------------------------*/
+#contact a {
+    color: #ff3300;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* -------------------------
+   Footer
+--------------------------*/
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #ff9900;
+    color: #fff;
+    margin-top: 50px;
+}
+
+/* -------------------------
+   Responsive
+--------------------------*/
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+}
